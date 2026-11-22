@@ -1,0 +1,20 @@
+{
+  "name": "playwright-axios-api-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API test framework using Playwright and Axios",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test tests/api",
+    "test:headed": "playwright test --headed",
+    "install:browsers": "playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.19.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "axios": "^1.12.2"
+  }
+}
